@@ -1,0 +1,6 @@
+name = "mesmer-commission"
+version = "0.1.0"
+defaultTargets = ["MesmerCommission"]
+
+[[lean_lib]]
+name = "MesmerCommission"
